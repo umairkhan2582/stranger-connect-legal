@@ -18,3 +18,8 @@ var x0=null,y0=0;lb.addEventListener('touchstart',function(e){x0=e.touches[0].cl
 lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))show(idx+(dx<0?1:-1));else if(dy>90)close()});
 })();
+(function(){var q=document.getElementById('qi');if(!q)return;
+function close(){q.hidden=true;document.body.style.overflow=''}
+document.querySelectorAll('[data-quick]').forEach(function(a){a.addEventListener('click',function(){setTimeout(function(){q.hidden=false;document.body.style.overflow='hidden';q.querySelector('.sheet-x').focus()},150)})});
+q.querySelector('.sheet-x').onclick=close;q.addEventListener('click',function(e){if(e.target===q)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!q.hidden)close()});})();

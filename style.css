@@ -80,3 +80,17 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px
 .seeall{color:#8fd9a8;font-weight:600;text-decoration:none}
 .support{display:grid;gap:4px}.support a,.support div{display:block;padding:10px 0;text-decoration:none}.support b{display:block;color:#fff;font-weight:500}.support span{color:#a9a3d6;font-size:14px;word-break:break-all}
 .big .stars{display:inline-flex;margin-top:6px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.install.quick{background:transparent;border:1.5px solid #8fd9a8;color:#8fd9a8}
+.install.quick:hover{background:rgba(143,217,168,.12)}
+.chips .sel{background:#2b4a3a;border-color:#8fd9a8;color:#dff5e7}
+.sheet{position:fixed;inset:0;z-index:1100;background:rgba(5,4,15,.7);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.sheet-in{position:relative;background:#1d1840;border:1px solid #3a3470;border-radius:20px 20px 0 0;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:24px 22px 28px;box-sizing:border-box;animation:up .25s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+@media(min-width:700px){.sheet{align-items:center}.sheet-in{border-radius:20px}}
+.sheet-in h3{margin:0 30px 6px 0;color:#fff;font-size:20px}
+.sheet-x{position:absolute;top:14px;right:14px;border:0;background:rgba(255,255,255,.1);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer}
+.steps{padding-left:20px;margin:16px 0;color:#d9d4ff;line-height:1.55}.steps li{margin:0 0 12px}.steps b{color:#fff}
+.sheet details{background:#15112f;border-radius:12px;padding:12px 14px;color:#d9d4ff;font-size:14px}.sheet summary{cursor:pointer;color:#fff;font-weight:600}
+.small{font-size:13px}
