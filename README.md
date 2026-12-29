@@ -1,6 +1,9 @@
-# Stranger Connect: legal and account pages
+# Stranger Connect: website, legal and account pages
 
 Public pages linked from the Google Play listing:
+
+- Home (landing page): https://umairkhan2582.github.io/stranger-connect-legal/
+- About us: https://umairkhan2582.github.io/stranger-connect-legal/about/
 
 - Delete account: https://umairkhan2582.github.io/stranger-connect-legal/delete-account/
 - Delete data: https://umairkhan2582.github.io/stranger-connect-legal/delete-data/
