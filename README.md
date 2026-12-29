@@ -1,2 +1,6 @@
-# stranger-connect-legal
-Public account and data deletion pages for the Stranger Connect Android app
+# Stranger Connect: account and data deletion
+
+Public pages linked from the Google Play listing:
+
+- Delete account: https://umairkhan2582.github.io/stranger-connect-legal/delete-account/
+- Delete data: https://umairkhan2582.github.io/stranger-connect-legal/delete-data/
